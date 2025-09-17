@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гурт "Грим та Грім"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">G&G</div>
+        <nav>
+            <a href="#about">Про гурт</a>
+            <a href="#schedule">Концерти</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+          <h1>Гурт "Грим та Грім"</h1>
+          <p>Справжній український рок, який гуркоче в серці.</p>
+          <p>«Грим та Грім» - це поєднання <span class="highlight">потужних</span> гітарних рифів, чесних текстів і вибухової енергії сцени. Ми граємо для тих, хто цінує живий звук, свободу та силу музики. <span class="highlight">Наші концерти</span> - це завжди контакт з залом, драйв і емоції. Приєднуйся до нас на найближчих виступах і відчуй цей саунд наживо!</p>
+          <button class="btn-yellow">ЗАМОВИТИ КВИТОК</button>
+        </div>
+    </section>
+    <section class="schedule" id="schedule">
+        <h2>Найближчі концерти</h2>
+        <div class="table">
+          <div class="row header">
+              <span>Місто / Заклад</span>
+              <span>К-сть місць</span>
+              <span>Дата і час</span>
+              <span></span> 
+          </div>
+          <div class="row">
+              <span>Київ - Docker-G Pub</span>
+              <span>250</span>
+              <span>25.10.2025, 19:00</span>
+              <button onclick="showPopup('buy-ticket')">Замовити квиток</button>
+          </div>
+          <div class="row">
+              <span>Львів - !FESTrepublic</span>
+              <span>400</span>
+              <span>01.11.2025, 20:00</span>
+              <button onclick="showPopup('buy-ticket')">Замовити квиток</button>
+          </div>
+          <div class="row">
+              <span>Одеса - Зелений театр</span>
+              <span>700</span>
+              <span>09.11.2025, 19:30</span>
+              <button onclick="showPopup('buy-ticket')">Замовити квиток</button>
+          </div>
+          <div class="row">
+              <span>Харків - ArtZavod</span>
+              <span>500</span>
+              <span>16.11.2025, 19:00</span>
+              <button onclick="showPopup('buy-ticket')">Замовити квиток</button>
+          </div>
+      </div>
+    </section>
+    <section class="artists" id="artists">
+        <div><img src="images/artist1.jpg"><p>Максим — гітара</p></div>
+        <div><img src="images/artist2.jpg"><p>Олена — вокал</p></div>
+        <div><img src="images/artist3.jpg"><p>Тарас — барабани</p></div>
+    </section>
+    <section class="history" id="about">
+        <h2>Наша історія</h2>
+        <p>«Грим та Грім» народився з бажання створювати музику, яка відчувається серцем. Ми почали свій шлях у маленькій студії в центрі Києва, де кожен акорд, кожне слово було наповнене емоціями та переживаннями. Це було місце, де народжувались наші перші пісні, де ми вчились грати разом як єдиний організм.
+            За роки нашої діяльності ми виступили на десятках сцен, від невеликих клубів до великих фестивалів. Наша музика - це поєднання традиційного року з сучасними елементами, що робить її унікальною та впізнаваною. Ми не боїмось експериментувати з звуком, додаючи електронні елементи або народні інструменти.
+            Кожен наш виступ - це не просто концерт, а справжня подія, де ми ділимося своєю енергією з глядачами та створюємо неповторну атмосферу. Ми віримо, що музика має силу обʼеднувати людей, створювати спільноти та надихати на зміни.
+            Наш колектив складається з досвідчених музикантів, кожен з яких привносить свій унікальний стиль та бачення. Максим створює неймовірні гітарні рифи, Олена зачаровує своїм вокалом, а Тарас тримає ритм, який змушує серця битися в унісон з музикою.</p>
+        <img src="images/band-photo.jpg">
+    </section>
+    <section id="contact">
+        <div class="contact-header">
+          <h2>Зв’яжись з нами</h2>
+          <p>Хочеш заказати виступ або маєш питання? Пиши!</p>
+        </div>
+
+        <div class="contact-wrapper">
+        <div class="contact-form">
+          <form>
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" placeholder="Введи своє ім’я">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Твій email">
+
+            <label for="message">Повідомлення</label>
+            <textarea id="message" placeholder="Розкажи про свою ідею..."></textarea>
+
+            <button type="submit">Відправити</button>
+          </form>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d8113.71783492639!2d30.523400000000004!3d50.4501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1suk!2sua!4v1694876521234!5m2!1suk!2sua" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+    <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        © 2025 «Грим та Грім». Всі права захищені.
+      </div>
+      <div class="footer-center">
+        <a href="mailto:booking@lotoplay">booking@lotoplay</a> · 
+        <a href="tel:+380991234567">+38 (099) 123-45-67</a>
+      </div>
+      <div class="footer-right" id="contacts">
+        <a href="#">Instagram</a> · 
+        <a href="#">YouTube</a> · 
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+    </footer>
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+            <p id="popup-message">Замовлення квитків доступне!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
